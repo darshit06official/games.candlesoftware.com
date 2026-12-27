@@ -828,42 +828,56 @@ useEffect(() => {
         </div>
       </section>
 
-<div className="mt-6 flex gap-3">
-  {[
-    {
-      label: "in",
-      name: "LinkedIn",
-      url: "#home",
-    },
-    {
-      label: "ig",
-      name: "Instagram",
-      url: "https://www.instagram.com/candle.softwares/",
-    },
-    {
-      label: "yt",
-      name: "YouTube",
-      url: "https://www.youtube.com/@candlegamess",
-    },
-  ].map((item) => (
-    <a
-      key={item.name}
-      href={item.url}
-      target={item.url !== "#home" ? "_blank" : undefined}
-      rel="noopener noreferrer"
-      aria-label={item.name}
-      title={item.name}
-      className="grid h-11 w-11 place-items-center rounded-full bg-white/10 text-sm font-black uppercase text-white transition hover:bg-[#047B58]"
-    >
-      {item.label}
-    </a>
-  ))}
-</div>
+
+
+<footer className="bg-[#28263A] px-4 py-12 text-white sm:px-7 md:px-10 lg:py-16">
+  <div className="mx-auto max-w-[1360px]">
+    <div className="grid gap-10 border-b border-white/10 pb-10 lg:grid-cols-[1.2fr_0.8fr_0.8fr_1fr]">
+      <div>
+        <Logo light />
+
+        <p className="mt-5 max-w-[420px] text-sm font-semibold leading-7 text-white/55 sm:text-base">
+          Candle Games creates playful mobile games and helps clients turn game ideas into polished, launch-ready products.
+        </p>
+
+        <div className="mt-6 flex gap-3">
+          {[
+            {
+              label: "in",
+              name: "LinkedIn",
+              url: "https://in.linkedin.com/company/candle-software",
+            },
+            {
+              label: "ig",
+              name: "Instagram",
+              url: "https://www.instagram.com/candle.softwares/",
+            },
+            {
+              label: "yt",
+              name: "YouTube",
+              url: "https://www.youtube.com/@candlegamess",
+            },
+          ].map((item) => (
+            <a
+              key={item.name}
+              href={item.url}
+              target={item.url !== "#home" ? "_blank" : undefined}
+              rel="noopener noreferrer"
+              aria-label={item.name}
+              title={item.name}
+              className="grid h-11 w-11 place-items-center rounded-full bg-white/10 text-sm font-black uppercase text-white transition hover:bg-[#047B58]"
+            >
+              {item.label}
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div>
 
 
 
-
-
+              
   <h3 className="text-lg font-black">Company</h3>
 
   <div className="mt-5 grid gap-3 text-sm font-bold text-white/60 sm:text-base">
